@@ -20,6 +20,7 @@ img = cv2.resize(img, (100, 100))
 img_flat = img.flatten().reshape(1, -1)
 # Make prediction
 prediction = model.predict(img_flat)[0]
+#random
 # Output results
 print("Predicted Label:", prediction)
 print("Description:", class_descriptions.get(prediction, "No description available"))
